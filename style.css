@@ -59,12 +59,9 @@ h3 { font-size: 19px; margin: 28px 0 12px; color: var(--navy-2); }
 .profile { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
 .profile img { width: 240px; height: 300px; object-fit: cover; border-radius: 6px; display: block; }
 .role { color: var(--muted); margin: 0 0 16px; font-size: 16px; }
-.links { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
-.links a {
-  display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 4px;
-  font-size: 14px; color: var(--navy); background: var(--bg-soft);
-}
-.links a:hover { border-color: var(--teal); color: var(--teal); text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 16px 0 0; padding: 0; list-style: none; }
+.links a { color: var(--teal); font-size: 16px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.links a:hover { color: var(--navy); }
 
 /* Focus list */
 .focus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
